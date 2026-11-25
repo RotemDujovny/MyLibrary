@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587954349468",
+    "project_id": "mylibrary-rotem",
+    "storage_bucket": "mylibrary-rotem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587954349468:android:c8136c489d59d72f5bd459",
+        "android_client_info": {
+          "package_name": "com.example.mylibrary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoUbX2h2q-4tmTjSAVvopD6GZ5cc4Hyyo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
