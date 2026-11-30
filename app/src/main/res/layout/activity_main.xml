@@ -36,6 +36,14 @@
         android:inputType="number"
         android:maxLength="4" />
 
+    <EditText
+        android:id="@+id/etRead"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="עמודים שקראתי"
+        android:inputType="number"
+        android:maxLength="4" />
+
     <Button
         android:id="@+id/btnSave"
         android:layout_width="match_parent"
@@ -47,6 +55,12 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="טעינה מהענן" />
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="מחיקת הספר" />
 
     <TextView
         android:id="@+id/tvStatus"
